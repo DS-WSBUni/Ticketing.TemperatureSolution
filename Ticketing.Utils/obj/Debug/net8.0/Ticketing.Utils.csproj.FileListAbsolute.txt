@@ -1,0 +1,11 @@
+D:\Prog\Ticketing.TemperatureSolution\Ticketing.Utils\bin\Debug\net8.0\Ticketing.Utils.deps.json
+D:\Prog\Ticketing.TemperatureSolution\Ticketing.Utils\bin\Debug\net8.0\Ticketing.Utils.dll
+D:\Prog\Ticketing.TemperatureSolution\Ticketing.Utils\bin\Debug\net8.0\Ticketing.Utils.pdb
+D:\Prog\Ticketing.TemperatureSolution\Ticketing.Utils\obj\Debug\net8.0\Ticketing.Utils.GeneratedMSBuildEditorConfig.editorconfig
+D:\Prog\Ticketing.TemperatureSolution\Ticketing.Utils\obj\Debug\net8.0\Ticketing.Utils.AssemblyInfoInputs.cache
+D:\Prog\Ticketing.TemperatureSolution\Ticketing.Utils\obj\Debug\net8.0\Ticketing.Utils.AssemblyInfo.cs
+D:\Prog\Ticketing.TemperatureSolution\Ticketing.Utils\obj\Debug\net8.0\Ticketing.Utils.csproj.CoreCompileInputs.cache
+D:\Prog\Ticketing.TemperatureSolution\Ticketing.Utils\obj\Debug\net8.0\Ticketing.Utils.dll
+D:\Prog\Ticketing.TemperatureSolution\Ticketing.Utils\obj\Debug\net8.0\refint\Ticketing.Utils.dll
+D:\Prog\Ticketing.TemperatureSolution\Ticketing.Utils\obj\Debug\net8.0\Ticketing.Utils.pdb
+D:\Prog\Ticketing.TemperatureSolution\Ticketing.Utils\obj\Debug\net8.0\ref\Ticketing.Utils.dll
